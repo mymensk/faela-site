@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faela — желания только для близких</title>
+<style>
+  :root{ --accent:#e0567a; --text:#1c1c1e; --muted:#6b6b70; --line:#ececf0; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+        background:linear-gradient(135deg,#fce7ee,#e8eaf6); color:var(--text);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:22px;
+         padding:46px 38px; max-width:460px; width:90%; text-align:center;
+         box-shadow:0 20px 60px rgba(120,20,60,.12); }
+  .logo{ font-size:60px; }
+  h1{ font-size:30px; margin:14px 0 6px; }
+  p{ color:#444; font-size:16px; line-height:1.6; margin:0 0 26px; }
+  .links{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  a.btn{ text-decoration:none; font-weight:600; font-size:15px; padding:12px 20px;
+         border-radius:14px; }
+  a.primary{ background:var(--accent); color:#fff; }
+  a.ghost{ background:#fff; color:var(--accent); border:1.5px solid var(--accent); }
+  footer{ margin-top:26px; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">💝</div>
+    <h1>Faela</h1>
+    <p>Делись желаниями только с близкими.<br>Приватно. По приглашению.</p>
+    <div class="links">
+      <a class="btn ghost" href="/privacy">Политика конфиденциальности</a>
+      <a class="btn ghost" href="/support">Поддержка</a>
+    </div>
+    <footer>© 2026 Faela · <a href="mailto:mymensk@gmail.com" style="color:inherit">mymensk@gmail.com</a></footer>
+  </div>
+</body>
+</html>
